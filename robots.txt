@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tv.al-rehman.workers.dev/sitemap.xml
